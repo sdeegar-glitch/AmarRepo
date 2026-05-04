@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Registration | Join the Future</title>
+    <meta name="description" content="A beautiful and secure registration experience.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Registration Form Card -->
+        <div id="registrationCard" class="card animate-fade-in">
+            <h1>Create Account</h1>
+            <p class="subtitle">Join our community of innovators</p>
+            
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="John Doe" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required minlength="8">
+                </div>
+                
+                <div class="form-group">
+                    <label for="bio">Short Bio</label>
+                    <textarea id="bio" rows="3" placeholder="Tell us about yourself..."></textarea>
+                </div>
+                
+                <button type="submit" id="submitBtn">Register Now</button>
+            </form>
+        </div>
+
+        <!-- Profile View Card (Hidden by default) -->
+        <div id="profileCard" class="card hidden">
+            <div class="profile-view">
+                <div id="avatar" class="profile-avatar">JD</div>
+                <h1 id="viewName">Welcome!</h1>
+                <p class="subtitle">Your account is ready</p>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-label">Full Name</div>
+                        <div id="displayFullName" class="info-value">-</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Email</div>
+                        <div id="displayEmail" class="info-value">-</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Bio</div>
+                        <div id="displayBio" class="info-value">-</div>
+                    </div>
+                </div>
+                
+                <button id="backBtn" class="secondary-btn">Register Another Account</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
